@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { profile } from '../data/profile';
+import HuggingFaceLink from './HuggingFaceLink';
 
 const service = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
 const template = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
@@ -30,6 +31,7 @@ export default function Contact() {
         <a href={'mailto:' + profile.email}>{profile.email}</a>
         <a href={profile.github}>GitHub</a>
         <a href={profile.linkedin}>LinkedIn</a>
+        <HuggingFaceLink />
       </div>
       {service && template && publicKey && (
         <form className="contact-form" onSubmit={send}>

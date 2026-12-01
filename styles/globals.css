@@ -99,6 +99,16 @@ summary:hover { text-decoration: underline; text-underline-offset: 0.23em; }
 .project-links { display: grid; gap: .35rem; margin-top: .75rem; }
 .project-details { margin-top: .75rem; }
 .project-details img { height: auto; margin-top: .8rem; border-radius: .2rem; }
+.contributions-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.contributions-grid .project-card { display: flex; flex-direction: column; padding: clamp(1rem, 2.5vw, 1.35rem); }
+.contributions-grid .project-card:is(:hover, :focus-within) { border-color: var(--accent); }
+.project-thumbnail { width: 100%; height: clamp(4.5rem, 10vw, 6rem); object-fit: cover; border-radius: .2rem; margin-bottom: 1rem; }
+.dark .project-thumbnail { filter: brightness(.74) saturate(.8); }
+.project-card .project-type { color: var(--muted); font-size: .875rem; margin-top: .35rem; }
+.technology-list { display: flex; flex-wrap: wrap; gap: .35rem; margin-block: .85rem 1rem; }
+.technology-list li { background: var(--wash); color: var(--ink); border-radius: .25rem; padding: .125rem .5rem; font-size: .8rem; }
+.contributions-grid .project-links { margin-top: auto; font-weight: 650; }
+.hugging-face-link { display: inline-flex; align-items: center; gap: .35em; }
 .secondary-research { margin-top: 1rem; }
 .archive { margin-top: 1.2rem; padding-top: .9rem; border-top: 1px solid var(--line); }
 .archive-grid, .skills-grid { margin-top: 1rem; gap: 1rem; }
@@ -114,6 +124,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 0.23em; }
 .contact-form input, .contact-form textarea { display: block; width: 100%; border: 1px solid var(--line); padding: .5rem; border-radius: .25rem; background: var(--surface); }
 .site-footer { border-top: 1px solid var(--line); background: var(--surface); }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1.5rem; padding-block: 1.4rem; font-size: .9rem; }
+.footer-socials { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
 
 @media (max-width: 760px) {
   .shell { width: min(calc(100% - 2rem), 70rem); }
@@ -126,7 +137,7 @@ summary:hover { text-decoration: underline; text-underline-offset: 0.23em; }
 }
 
 @media (max-width: 540px) {
-  .hero, .interest-grid, .feature, .split, .systems-grid, .archive-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero, .interest-grid, .feature, .split, .systems-grid, .archive-grid, .contributions-grid { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: 2.7rem; }
   .portrait { max-width: 10rem; }
   .poster { grid-template-columns: minmax(5rem, .5fr) minmax(0, 1fr); align-items: center; }
@@ -135,4 +146,5 @@ summary:hover { text-decoration: underline; text-underline-offset: 0.23em; }
 
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
+  .contributions-grid .project-card { transition: border-color .18s ease; }
 }

@@ -4,6 +4,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 const links = [
   ['Research', '#research'],
   ['Systems', '#systems'],
+  ['Open source', '#contributions'],
   ['Recognition', '#achievements'],
   ['Background', '#experience'],
   ['Contact', '#contact'],

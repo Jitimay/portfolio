@@ -2,8 +2,9 @@ import Head from 'next/head';
 import Navbar from '../components/Navbar';
 import ProjectCard from '../components/ProjectCard';
 import Contact from '../components/Contact';
+import HuggingFaceLink from '../components/HuggingFaceLink';
 import { awards, experience, interests, profile } from '../data/profile';
-import { dawa, otherProjects, regulus, systems } from '../data/projects';
+import { contributions, dawa, otherProjects, regulus, systems } from '../data/projects';
 import { skills } from '../data/skills';
 
 const siteUrl = 'https://portfolio-steel-one-91.vercel.app';
@@ -116,6 +117,15 @@ export default function Home() {
           </details>
         </Section>
 
+        <Section id="contributions" title="Research & Open-Source Contributions">
+          <div className="contributions-grid">
+            {contributions.map((project) => <ProjectCard key={project.id} project={project} />)}
+          </div>
+          <div className="link-row">
+            <HuggingFaceLink>Explore more on Hugging Face</HuggingFaceLink>
+          </div>
+        </Section>
+
         <Section id="achievements" title="Awards & research presentations">
           <div className="split">
             <div><h3>Awards</h3><Timeline entries={awards} /></div>
@@ -166,6 +176,11 @@ export default function Home() {
       <footer className="site-footer">
         <div className="shell footer-inner">
           <span>Josué Jitimay · Bujumbura, Burundi</span>
+          <nav className="footer-socials" aria-label="Professional profiles">
+            <a href={profile.github}>GitHub</a>
+            <a href={profile.linkedin}>LinkedIn</a>
+            <HuggingFaceLink />
+          </nav>
           <a href="#top">Back to top</a>
         </div>
       </footer>

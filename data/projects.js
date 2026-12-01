@@ -93,3 +93,46 @@ export const otherProjects = [
     ],
   },
 ];
+
+export const contributions = [
+  {
+    id: 'dawa-voice',
+    title: 'Dawa Voice',
+    category: 'Low-Resource NLP & Speech Recognition',
+    type: 'Open-Source Dataset',
+    description: 'An experimental Kirundi–French audio dataset associated with Dawa AI. It explores code-switching and speech recognition in healthcare to support accessible AI for underrepresented African languages.',
+    thumbnail: '/media/contributions/dawa-voice.png',
+    technologies: ['Whisper', 'Intron Sahara', 'ASR', 'Multilingual NLP'],
+    links: [{ label: 'View on Hugging Face', href: 'https://huggingface.co/datasets/Jitimay/dawa-voice-kirundi-fr' }],
+  },
+  {
+    id: 'mwanga-ai',
+    title: 'Mwanga AI',
+    category: 'AI & Economic Intelligence',
+    type: 'Experimental AI Project',
+    description: 'Explores how mobile money transactions, electricity use, internet activity, and social indicators could help estimate informal economic activity, with an initial focus on Burundi.',
+    thumbnail: '/media/contributions/mwanga-ai.png',
+    technologies: ['Python', 'Random Forest', 'Scikit-learn', 'Streamlit', 'Flask', 'Elasticsearch', 'Docker'],
+    links: [{ label: 'View on Hugging Face', href: 'https://huggingface.co/spaces/Jitimay/Mwanga-AI' }],
+  },
+  {
+    id: 'g-fin',
+    title: 'G-FIN — Global Financial Immunity Network',
+    category: 'Financial Intelligence & Risk Modelling',
+    type: 'Experimental Research Project',
+    description: 'Uses quantitative modelling and interactive visualizations to explore national financial resilience, macroeconomic indicators, sovereign risk, and potential financial crisis scenarios.',
+    thumbnail: '/media/contributions/g-fin.png',
+    technologies: ['Python', 'NumPy', 'Pandas', 'Streamlit', 'Plotly'],
+    links: [{ label: 'View on Hugging Face', href: 'https://huggingface.co/spaces/Jitimay/gfin-financial-immunity' }],
+  },
+  {
+    id: 'gemini-sms-bridge',
+    title: 'Gemini SMS Bridge',
+    category: 'Accessible AI & Embedded Systems',
+    type: 'Applied AI Prototype',
+    description: 'An early prototype behind Nodus AI that connects embedded telecommunications hardware to cloud AI inference. It delivers multilingual AI replies by SMS for people without smartphones or direct internet access.',
+    thumbnail: '/media/contributions/gemini-sms-bridge.png',
+    technologies: ['Python', 'Flask', 'Gemini API', 'ESP32', 'SIM800', 'GSM/GPRS', 'Docker'],
+    links: [{ label: 'View on Hugging Face', href: 'https://huggingface.co/spaces/Jitimay/gemini-sms-bridge' }],
+  },
+];

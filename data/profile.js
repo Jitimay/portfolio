@@ -3,6 +3,7 @@ export const profile = {
   email: 'jitimayjosh1@gmail.com',
   github: 'https://github.com/Jitimay',
   linkedin: 'https://www.linkedin.com/in/josu%C3%A9-jitimay-8b4aa923a',
+  huggingFace: 'https://huggingface.co/Jitimay',
   cv: '/cv/Josue_Jitimay_Mila_MSc_Research_CV.pdf',
 };
 
