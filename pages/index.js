@@ -144,7 +144,10 @@ export default function Home() {
           <div className="split">
             <div>
               <h3>Education</h3>
-              <Timeline entries={[[ '2026', 'Computer Science and Software Engineering', 'Bujumbura International University, Burundi · Graduated with distinction' ]]} />
+              <Timeline entries={[
+                ['2026', 'Computer Science and Software Engineering', 'Bujumbura International University, Burundi · Graduated with distinction'],
+                [null, 'Secondary education', 'Studied mathematics and physics at Lycees du Lac Tanganyika.'],
+              ]} />
               {profile.cv
                 ? <a className="text-link" href={profile.cv} download>Download academic CV (PDF)</a>
                 : <p className="availability">Academic CV forthcoming.</p>}
