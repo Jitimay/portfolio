@@ -146,7 +146,7 @@ export default function Home() {
               <h3>Education</h3>
               <Timeline entries={[
                 ['2026', 'Computer Science and Software Engineering', 'Bujumbura International University, Burundi · Graduated with distinction'],
-                [null, 'Secondary education', 'Studied mathematics and physics at Lycees du Lac Tanganyika.'],
+                ['2021', 'Secondary education', 'Studied mathematics and physics at Lycees du Lac Tanganyika.'],
               ]} />
               {profile.cv
                 ? <a className="text-link" href={profile.cv} download>Download academic CV (PDF)</a>
