@@ -28,7 +28,7 @@ export const systems = [
   {
     id: 'ikimashini',
     links: [
-      { label: 'Watch the iKimashini vending demo', href: 'https://www.youtube.com/watch?v=jkhw5eVDXKs' },
+      { label: 'Watch the iKimashini vending demo', href: 'https://drive.google.com/file/d/1iMmcJrQkIgMY8O_LZQmhI0TuEYvqeoE0/view?usp=sharing' },
       { label: 'Watch the iKimashini Petro prototype', href: 'https://www.youtube.com/watch?v=JJSYmm0JVI0' },
     ],
     title: 'iKimashini',
